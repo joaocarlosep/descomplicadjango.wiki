@@ -42,3 +42,6 @@ E fim. O Django estará instalado. Para verificar a versão (e se deu tudo certo
 
 > `django.get_version()`
 
+Para sair desse ambiente "python" basta digitar:
+
+> `exit()`
